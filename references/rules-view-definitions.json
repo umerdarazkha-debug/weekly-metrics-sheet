@@ -1,0 +1,47 @@
+{
+  "checked": "2026-11-26",
+  "warning": "A view is NOT the same thing on each platform. Do not add views across platforms and call it reach.",
+  "platforms": {
+    "youtube": {
+      "definition": "A view is counted when a video starts to play, for every format including Shorts. Engaged views (the older, longer-watch count) still drive Partner Program earnings and are a separate metric.",
+      "source_url": "https://support.google.com/youtubecreatorstudio/answer/2991785",
+      "checked": "2026-11-26",
+      "verified": true,
+      "export_note": "Which of 'Views' or 'Engaged views' lands in the Views column of your export depends on the report you build. UNVERIFIED: check the column header in your file."
+    },
+    "instagram": {
+      "definition": "Views is the number of times the media was played or displayed. It replaced plays and impressions. For Reels it counts starts and replays (third-party reports; Meta's reference only says times played).",
+      "source_url": "https://developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights/",
+      "checked": "2026-11-26",
+      "verified": true,
+      "export_note": "The Meta Business Suite CSV header names are not documented on an official page. verified: false for header names."
+    },
+    "tiktok": {
+      "definition": "TikTok's ads glossary defines a video view as the video starting to play, with replays NOT counted. No official page was found for the organic (creator) view count.",
+      "source_url": "https://ads.tiktok.com/help/article/video-play",
+      "checked": "2026-11-26",
+      "verified": false,
+      "export_note": "UNVERIFIED RULE: check https://ads.tiktok.com/help/article/video-play and TikTok Studio help for the organic count. Export header names also come from a third-party guide only."
+    }
+  },
+  "column_sources": {
+    "youtube_table_data": {
+      "source_url": "https://www.freecodecamp.org/news/extract-youtube-analytics-data-and-analyze-in-python/",
+      "checked": "2026-11-26",
+      "verified": "partial",
+      "note": "Lists Content, Video title, Video publish time, Duration, Views, Watch time, Subscribers, Average view duration, Impressions, Impressions click-through rate (%). Likes, comments, shares and average percentage viewed appear when added in advanced mode. A Total row sits at the top."
+    },
+    "instagram_api_metrics": {
+      "source_url": "https://developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights/",
+      "checked": "2026-11-26",
+      "verified": true,
+      "note": "views, reach, likes, comments, shares, saved, ig_reels_avg_watch_time, total_interactions, follows"
+    },
+    "tiktok_export": {
+      "source_url": "https://help.social.conviva.com/en/articles/4076984-importing-tiktok-data-into-conviva-social-insights",
+      "checked": "2026-11-26",
+      "verified": false,
+      "note": "Third-party import template: Video title, Video link, Post time, Total likes, Total comments, Total shares, Total views."
+    }
+  }
+}
