@@ -42,6 +42,10 @@ YouTube counts a view when playback starts. Instagram's "views" replaced plays a
 
 `bash tests/run.sh` (offline, made-up channel and numbers). Asserts 6 groups (2 across three platforms, 1 across two, 3 unmatched including a same-title repost 9 days later), per-platform totals, and the week-over-week lines.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT
